@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#333b40"/><stop offset=".4" stop-color="#171b1e"/><stop offset="1" stop-color="#070809"/></linearGradient>
+    <linearGradient id="car" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#737e84"/><stop offset=".15" stop-color="#252c30"/><stop offset=".6" stop-color="#090b0c"/><stop offset="1" stop-color="#363e43"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#b9c5ca" stop-opacity=".42"/><stop offset="1" stop-color="#b9c5ca" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1800v1100H0z"/>
+  <path d="M0 173h1800M0 204h1800" stroke="#c1cbd0" stroke-opacity=".16"/>
+  <path d="m1250 120 400 0-263 440h-295z" fill="#d6dde0" fill-opacity=".08"/>
+  <path d="M0 850h1800v250H0z" fill="#07090a"/>
+  <ellipse cx="1030" cy="928" rx="685" ry="153" fill="url(#light)"/>
+  <path d="M210 741c122-91 327-139 549-152l261-187c59-42 130-58 200-47l218 36c76 13 138 61 181 121l81 105c49 24 79 62 89 117l8 73H127c7-31 33-53 83-66Z" fill="url(#car)" stroke="#879298" stroke-opacity=".58" stroke-width="3"/>
+  <path d="m1003 456 61-45c43-32 89-43 145-33l191 31c41 7 82 40 112 81l44 61-553-95Z" fill="#1b2226" stroke="#bac3c7" stroke-opacity=".35" stroke-width="3"/>
+  <path d="m1096 439-38 133m233-96 69 136" stroke="#aab4b8" stroke-opacity=".32" stroke-width="3"/>
+  <path d="m328 715 183-80 94 13-38 47-239 36Zm1116-68 139 20 53 51-140-14-52-57Z" fill="#dce3e5" fill-opacity=".25"/>
+  <circle cx="478" cy="808" r="104" fill="#07090a" stroke="#7b858b" stroke-width="7"/><circle cx="478" cy="808" r="60" fill="#1d2428" stroke="#c1c9cc" stroke-opacity=".7" stroke-width="5"/><circle cx="478" cy="808" r="12" fill="#dce1e3"/>
+  <circle cx="1453" cy="808" r="104" fill="#07090a" stroke="#7b858b" stroke-width="7"/><circle cx="1453" cy="808" r="60" fill="#1d2428" stroke="#c1c9cc" stroke-opacity=".7" stroke-width="5"/><circle cx="1453" cy="808" r="12" fill="#dce1e3"/>
+  <path d="M199 701c276-74 511-74 809-23" stroke="#e2e8ea" stroke-opacity=".52" stroke-width="4"/>
+  <path d="M522 681c148-28 251-33 374-17m-315 28 340-5" stroke="#c4cdd1" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M1460 180c-87 35-124 78-152 148" stroke="#e4eaec" stroke-opacity=".4" stroke-width="4"/>
+  <path d="M1580 179c-77 65-96 112-105 191" stroke="#e4eaec" stroke-opacity=".2" stroke-width="2"/>
+  <text x="145" y="1010" fill="#d1d7da" fill-opacity=".58" font-family="Arial,sans-serif" font-size="16" letter-spacing="7">THE FINISH IS IN THE DETAIL</text>
+</svg>

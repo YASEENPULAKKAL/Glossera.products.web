@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#333b40"/><stop offset=".38" stop-color="#1b2024"/><stop offset="1" stop-color="#080a0b"/></linearGradient>
+    <linearGradient id="body" x1=".1" x2=".8" y2="1"><stop stop-color="#657078"/><stop offset=".14" stop-color="#202529"/><stop offset=".55" stop-color="#080a0b"/><stop offset="1" stop-color="#495258"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#d7dfe2" stop-opacity=".65"/><stop offset="1" stop-color="#bbc5ca" stop-opacity="0"/></linearGradient>
+    <radialGradient id="floor"><stop stop-color="#647077" stop-opacity=".55"/><stop offset="1" stop-color="#07090a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1800v1100H0z"/>
+  <path d="M0 146h1800v3H0zm0 28h1800v1H0z" fill="#e6ebed" fill-opacity=".22"/>
+  <path d="M150 0h420L390 460H0zM1300 0h390l-92 432h-452z" fill="url(#shine)" opacity=".4"/>
+  <path d="M0 755h1800v345H0z" fill="#080a0b"/>
+  <ellipse cx="926" cy="934" rx="758" ry="167" fill="url(#floor)"/>
+  <path d="M257 720c64-94 202-148 404-162l205-147c55-39 120-55 188-48l249 26c74 8 135 50 185 107l94 109c65 20 105 59 120 121l13 73H174c7-36 35-62 83-79Z" fill="url(#body)" stroke="#b3bdc1" stroke-opacity=".6" stroke-width="3"/>
+  <path d="m875 550 80-82c34-36 77-51 131-45l215 22c54 6 94 35 139 93l45 55-610-43Z" fill="#171d20" stroke="#ccd4d7" stroke-opacity=".5" stroke-width="3"/>
+  <path d="m986 470-28 113m242-95 53 111" stroke="#bbc5c9" stroke-opacity=".38" stroke-width="3"/>
+  <path d="M308 701c184-76 347-99 565-83m112-29c205 0 356 33 486 90" stroke="#e4eaec" stroke-opacity=".52" stroke-width="4"/>
+  <path d="m335 675 112-42 87 7-25 41-174 24Zm1103-16 121 18 42 38-119-10-44-46Z" fill="#d8e0e3" fill-opacity=".34"/>
+  <circle cx="524" cy="798" r="107" fill="#060809" stroke="#89949a" stroke-width="7"/><circle cx="524" cy="798" r="65" fill="#22292d" stroke="#d1d8da" stroke-opacity=".75" stroke-width="5"/><circle cx="524" cy="798" r="13" fill="#dbe1e3"/>
+  <circle cx="1471" cy="798" r="107" fill="#060809" stroke="#89949a" stroke-width="7"/><circle cx="1471" cy="798" r="65" fill="#22292d" stroke="#d1d8da" stroke-opacity=".75" stroke-width="5"/><circle cx="1471" cy="798" r="13" fill="#dbe1e3"/>
+  <path d="M114 1005h1572" stroke="#d9e0e2" stroke-opacity=".2"/>
+  <text x="1380" y="1000" fill="#cbd2d5" fill-opacity=".68" font-family="Arial,sans-serif" font-size="14" letter-spacing="6">GLOSSERA / THE REVEAL</text>
+</svg>
